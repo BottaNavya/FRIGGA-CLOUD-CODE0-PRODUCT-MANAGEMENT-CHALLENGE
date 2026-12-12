@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="1200" height="760" fill="#18181b" rx="10"/>
+  <rect width="1200" height="36" fill="#111114" rx="10"/>
+  <text x="415" y="22" fill="#a1a1aa" font-size="11">Screen 3 — Interactive Blast-Radius Dependency Visualization (Ego Sub-Graph)</text>
+
+  <!-- Toolbar -->
+  <rect x="24" y="52" width="1152" height="48" rx="8" fill="#252526" stroke="#3f3f46"/>
+  <text x="42" y="81" fill="#ffffff" font-size="13" font-weight="700">Ego Sub-Graph: verifySession()</text>
+  <rect x="276" y="62" width="66" height="28" rx="5" fill="#27272a"/>
+  <text x="292" y="80" fill="#a1a1aa" font-size="11">1 Hop</text>
+  <rect x="348" y="62" width="72" height="28" rx="5" fill="#2563eb"/>
+  <text x="364" y="80" fill="#ffffff" font-size="11" font-weight="700">2 Hops</text>
+  <rect x="426" y="62" width="72" height="28" rx="5" fill="#27272a"/>
+  <text x="442" y="80" fill="#a1a1aa" font-size="11">3 Hops</text>
+
+  <rect x="530" y="62" width="110" height="28" rx="5" fill="#1e3a8a" stroke="#3b82f6"/>
+  <text x="546" y="80" fill="#93c5fd" font-size="11">All Edges (7)</text>
+  <rect x="648" y="62" width="116" height="28" rx="5" fill="#27272a"/>
+  <text x="662" y="80" fill="#a1a1aa" font-size="11">AST Verified (4)</text>
+  <rect x="772" y="62" width="136" height="28" rx="5" fill="#27272a"/>
+  <text x="786" y="80" fill="#fbbf24" font-size="11">Inferred HTTP (3)</text>
+  <rect x="1050" y="62" width="110" height="28" rx="5" fill="#27272a" stroke="#52525b"/>
+  <text x="1073" y="80" fill="#e4e4e7" font-size="11">Reset Zoom</text>
+
+  <!-- Canvas Background -->
+  <rect x="24" y="116" width="1152" height="604" rx="8" fill="#141417" stroke="#27272a"/>
+  <!-- Column Headers -->
+  <text x="72" y="148" fill="#60a5fa" font-size="11" font-weight="700">TARGET SYMBOL</text>
+  <text x="360" y="148" fill="#94a3b8" font-size="11" font-weight="700">HOP 1 — LOCAL CALLERS</text>
+  <text x="650" y="148" fill="#94a3b8" font-size="11" font-weight="700">HOP 2 — TRANSITIVE</text>
+  <text x="930" y="148" fill="#fbbf24" font-size="11" font-weight="700">CROSS-REPO CONSUMERS</text>
+
+  <!-- Connectors -->
+  <path d="M 244 370 C 295 370, 295 235, 348 235" fill="none" stroke="#60a5fa" stroke-width="2.5"/>
+  <path d="M 244 370 C 295 370, 295 370, 348 370" fill="none" stroke="#60a5fa" stroke-width="2.5"/>
+  <path d="M 244 370 C 295 370, 295 505, 348 505" fill="none" stroke="#60a5fa" stroke-width="2.5"/>
+
+  <path d="M 556 235 C 600 235, 600 265, 642 265" fill="none" stroke="#60a5fa" stroke-width="2"/>
+  <path d="M 556 370 C 600 370, 600 440, 642 440" fill="none" stroke="#60a5fa" stroke-width="2"/>
+
+  <path d="M 850 265 C 890 265, 890 235, 924 235" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <path d="M 850 265 C 890 265, 890 385, 924 385" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <path d="M 850 440 C 890 440, 890 535, 924 535" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="6,4"/>
+
+  <!-- Target Node -->
+  <rect x="48" y="318" width="196" height="104" rx="10" fill="#1e3a8a" stroke="#60a5fa" stroke-width="2.5"/>
+  <text x="64" y="346" fill="#ffffff" font-size="13" font-weight="700">verifySession()</text>
+  <text x="64" y="366" fill="#bfdbfe" font-size="10">orbit-backend/src/auth/token.ts</text>
+  <rect x="64" y="384" width="94" height="22" rx="11" fill="#7f1d1d"/>
+  <text x="76" y="399" fill="#fca5a5" font-size="10" font-weight="700">Risk: 78 High</text>
+
+  <!-- Hop 1 Nodes -->
+  <rect x="348" y="190" width="208" height="90" rx="8" fill="#252526" stroke="#3b82f6"/>
+  <text x="364" y="218" fill="#ffffff" font-size="12" font-weight="600">requireAuthMiddleware</text>
+  <text x="364" y="238" fill="#a1a1aa" font-size="10">src/middleware/auth.ts:14</text>
+  <text x="364" y="260" fill="#4ade80" font-size="10">✓ Verified AST Import</text>
+
+  <rect x="348" y="325" width="208" height="90" rx="8" fill="#252526" stroke="#3b82f6"/>
+  <text x="364" y="353" fill="#ffffff" font-size="12" font-weight="600">checkoutController</text>
+  <text x="364" y="373" fill="#a1a1aa" font-size="10">src/routes/checkout.ts:18</text>
+  <text x="364" y="395" fill="#4ade80" font-size="10">✓ checkout.test.ts linked</text>
+
+  <rect x="348" y="460" width="208" height="90" rx="8" fill="#252526" stroke="#3b82f6"/>
+  <text x="364" y="488" fill="#ffffff" font-size="12" font-weight="600">refreshSessionToken</text>
+  <text x="364" y="508" fill="#a1a1aa" font-size="10">src/auth/refresh.ts:51</text>
+  <text x="364" y="530" fill="#4ade80" font-size="10">✓ Verified AST Import</text>
+
+  <!-- Hop 2 Nodes -->
+  <rect x="642" y="220" width="208" height="90" rx="8" fill="#252526" stroke="#52525b"/>
+  <text x="658" y="248" fill="#ffffff" font-size="12" font-weight="600">GET /api/v1/session/verify</text>
+  <text x="658" y="268" fill="#a1a1aa" font-size="10">src/routes/session.ts:22</text>
+  <text x="658" y="290" fill="#93c5fd" font-size="10">Public HTTP Entry Point</text>
+
+  <rect x="642" y="395" width="208" height="90" rx="8" fill="#252526" stroke="#52525b"/>
+  <text x="658" y="423" fill="#ffffff" font-size="12" font-weight="600">POST /api/v1/sso/exchange</text>
+  <text x="658" y="443" fill="#a1a1aa" font-size="10">src/routes/sso.ts:88</text>
+  <text x="658" y="465" fill="#93c5fd" font-size="10">Internal SSO Contract</text>
+
+  <!-- Cross-Repo Nodes -->
+  <rect x="924" y="185" width="224" height="100" rx="8" fill="#27272a" stroke="#f59e0b" stroke-width="2"/>
+  <text x="940" y="212" fill="#fbbf24" font-size="12" font-weight="700">pulse-service (Uncloned)</text>
+  <text x="940" y="232" fill="#e4e4e7" font-size="10">src/middleware/auth.ts:64</text>
+  <text x="940" y="252" fill="#f87171" font-size="10">⚠ No linked integration test</text>
+  <text x="940" y="272" fill="#a1a1aa" font-size="9">Indexed 2h ago</text>
+
+  <rect x="924" y="335" width="224" height="100" rx="8" fill="#27272a" stroke="#f59e0b"/>
+  <text x="940" y="362" fill="#fbbf24" font-size="12" font-weight="700">orbit-frontend (Uncloned)</text>
+  <text x="940" y="382" fill="#e4e4e7" font-size="10">src/api/sessionClient.ts:29</text>
+  <text x="940" y="402" fill="#4ade80" font-size="10">✓ session.spec.ts covered</text>
+  <text x="940" y="422" fill="#a1a1aa" font-size="9">Indexed 7h ago</text>
+
+  <rect x="924" y="485" width="224" height="100" rx="8" fill="#27272a" stroke="#f59e0b"/>
+  <text x="940" y="512" fill="#fbbf24" font-size="12" font-weight="700">Harbor-Accounts-Hub</text>
+  <text x="940" y="532" fill="#e4e4e7" font-size="10">src/handlers/sso.ts:112</text>
+  <text x="940" y="552" fill="#4ade80" font-size="10">✓ sso.test.ts covered</text>
+  <text x="940" y="572" fill="#a1a1aa" font-size="9">Indexed 7h ago</text>
+
+  <!-- Evidence Popover -->
+  <rect x="52" y="582" width="520" height="114" rx="8" fill="#1e293b" stroke="#f59e0b"/>
+  <text x="70" y="606" fill="#fbbf24" font-size="11" font-weight="700">EDGE EVIDENCE INSPECTOR — Inferred HTTP Call (Confidence: 92%)</text>
+  <text x="70" y="628" fill="#e2e8f0" font-size="11" font-family="monospace">pulse-service/src/middleware/auth.ts:64 → fetch(`${ORBIT_URL}/api/v1/session/verify`)</text>
+  <rect x="70" y="646" width="102" height="28" rx="5" fill="#14532d"/>
+  <text x="86" y="664" fill="#86efac" font-size="10" font-weight="600">👍 Helpful Edge</text>
+  <rect x="184" y="646" width="120" height="28" rx="5" fill="#7f1d1d"/>
+  <text x="198" y="664" fill="#fca5a5" font-size="10" font-weight="600">👎 False Positive</text>
+
+  <rect y="736" width="1200" height="24" fill="#007acc"/>
+  <text x="16" y="752" fill="#ffffff" font-size="11">Ego Sub-Graph · 8 Nodes · 8 Edges · 0 Unrelated Workspace Clutter</text>
+</svg>

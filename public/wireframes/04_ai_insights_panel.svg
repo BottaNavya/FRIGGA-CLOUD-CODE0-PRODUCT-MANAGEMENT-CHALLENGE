@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="1200" height="760" fill="#18181b" rx="10"/>
+  <rect width="1200" height="36" fill="#111114" rx="10"/>
+  <text x="415" y="22" fill="#a1a1aa" font-size="11">Screen 4 — AI Insights, Uncloned Preview &amp; Plan-Guard Panel</text>
+
+  <!-- Left Panel: Code Editor + Risk Breakdown -->
+  <rect x="24" y="52" width="560" height="668" rx="8" fill="#202024" stroke="#3f3f46"/>
+  <text x="44" y="82" fill="#ffffff" font-size="14" font-weight="700">Deterministic Risk Score Breakdown: 78 / 100 (High)</text>
+  <text x="44" y="102" fill="#a1a1aa" font-size="11">Computed locally via sql.js + Org Graph (Zero LLM guesswork)</text>
+
+  <!-- Risk Bars -->
+  <text x="44" y="140" fill="#e4e4e7" font-size="11" font-weight="600">Cross-Repo Consumers (35% weight) — 3 uncloned services</text>
+  <rect x="44" y="150" width="516" height="12" rx="6" fill="#27272a"/>
+  <rect x="44" y="150" width="440" height="12" rx="6" fill="#ef4444"/>
+
+  <text x="44" y="188" fill="#e4e4e7" font-size="11" font-weight="600">Local Fan-In Centrality (25% weight) — 4 direct/transitive modules</text>
+  <rect x="44" y="198" width="516" height="12" rx="6" fill="#27272a"/>
+  <rect x="44" y="198" width="360" height="12" rx="6" fill="#f59e0b"/>
+
+  <text x="44" y="236" fill="#e4e4e7" font-size="11" font-weight="600">90-Day Git Churn (20% weight) — 14 commits (3 hotfixes)</text>
+  <rect x="44" y="246" width="516" height="12" rx="6" fill="#27272a"/>
+  <rect x="44" y="246" width="390" height="12" rx="6" fill="#f59e0b"/>
+
+  <text x="44" y="284" fill="#e4e4e7" font-size="11" font-weight="600">Test Coverage Gaps (20% weight) — 1 consumer lacks tests</text>
+  <rect x="44" y="294" width="516" height="12" rx="6" fill="#27272a"/>
+  <rect x="44" y="294" width="310" height="12" rx="6" fill="#3b82f6"/>
+
+  <!-- Uncloned Consumer Snippet Preview -->
+  <rect x="44" y="336" width="520" height="224" rx="8" fill="#18181b" stroke="#f59e0b" stroke-opacity="0.7"/>
+  <text x="62" y="362" fill="#fbbf24" font-size="12" font-weight="700">UNCLONED CONSUMER PREVIEW (Read-Only Org Index)</text>
+  <text x="62" y="382" fill="#a1a1aa" font-size="11">Repo: pulse-service · File: src/middleware/auth.ts (Indexed 2h ago)</text>
+  <rect x="62" y="396" width="484" height="114" rx="5" fill="#111114"/>
+  <text x="74" y="418" fill="#71717a" font-size="11" font-family="monospace">62 | export async function guardPulseRequest(req) {</text>
+  <text x="74" y="438" fill="#fbbf24" font-size="11" font-family="monospace">63 |   const res = await fetch(`${ORBIT_API}/api/v1/session/verify`, {</text>
+  <text x="74" y="458" fill="#fbbf24" font-size="11" font-family="monospace">64 |     headers: { Authorization: req.headers.authorization }</text>
+  <text x="74" y="478" fill="#71717a" font-size="11" font-family="monospace">65 |   }); // Expects { userId, role, expiresAt }</text>
+  <text x="74" y="498" fill="#71717a" font-size="11" font-family="monospace">66 |   return res.json();</text>
+  <text x="62" y="538" fill="#f87171" font-size="11">⚠ Missing Test Warning: No test file imports guardPulseRequest()</text>
+
+  <rect x="44" y="580" width="520" height="116" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.5"/>
+  <text x="62" y="606" fill="#93c5fd" font-size="12" font-weight="700">AI AGENT GUARDRAIL SUMMARY</text>
+  <text x="62" y="628" fill="#e2e8f0" font-size="11">• MCP tool code0_get_blast_radius returned 7 downstream dependencies.</text>
+  <text x="62" y="648" fill="#e2e8f0" font-size="11">• Backward-compatibility mode enforced: optional parameter required.</text>
+  <text x="62" y="668" fill="#4ade80" font-size="11">✓ Zero hedging phrases detected in proposed plan.</text>
+
+  <!-- Right Panel: Plan-Guard Execution Plan -->
+  <rect x="604" y="52" width="572" height="668" rx="8" fill="#252526" stroke="#3b82f6"/>
+  <rect x="604" y="52" width="572" height="44" rx="8" fill="#1e3a8a"/>
+  <text x="624" y="79" fill="#ffffff" font-size="13" font-weight="700">Code0 Plan-Guard — Auto-Augmented Execution Plan</text>
+  <rect x="1050" y="62" width="108" height="24" rx="12" fill="#2563eb"/>
+  <text x="1066" y="78" fill="#ffffff" font-size="10" font-weight="700">Agent: Claude</text>
+
+  <text x="624" y="124" fill="#a1a1aa" font-size="11" font-weight="700">CONTEXT &amp; BLAST-RADIUS CONSTRAINTS</text>
+  <rect x="624" y="136" width="532" height="84" rx="6" fill="#18181b" stroke="#3f3f46"/>
+  <text x="640" y="158" fill="#e4e4e7" font-size="11">Target: verifySession() in orbit-backend/src/auth/token.ts</text>
+  <text x="640" y="178" fill="#fbbf24" font-size="11">Constraint: Preserve response shape { userId, role, expiresAt } for 3 uncloned repos.</text>
+  <text x="640" y="198" fill="#60a5fa" font-size="11">Impacted Tests: checkout.test.ts, session.spec.ts, sso.test.ts</text>
+
+  <text x="624" y="248" fill="#a1a1aa" font-size="11" font-weight="700">STRUCTURED TASKS (APPROVAL REQUIRED)</text>
+  <rect x="624" y="262" width="532" height="66" rx="6" fill="#18181b" stroke="#22c55e" stroke-opacity="0.6"/>
+  <text x="640" y="286" fill="#ffffff" font-size="12" font-weight="600">Task 1: Extend verifySession(token, opts?: VerifyOptions)</text>
+  <text x="640" y="308" fill="#a1a1aa" font-size="11">Keep opts optional so existing callers in routes/checkout.ts remain backwards-compatible.</text>
+
+  <rect x="624" y="340" width="532" height="66" rx="6" fill="#18181b" stroke="#3f3f46"/>
+  <text x="640" y="364" fill="#ffffff" font-size="12" font-weight="600">Task 2: Update /api/v1/session/verify response headers safely</text>
+  <text x="640" y="386" fill="#a1a1aa" font-size="11">Append X-Session-Version without altering JSON body consumed by pulse-service.</text>
+
+  <rect x="624" y="418" width="532" height="66" rx="6" fill="#18181b" stroke="#f59e0b" stroke-opacity="0.7"/>
+  <text x="640" y="442" fill="#fbbf24" font-size="12" font-weight="600">Task 3 (ImpactLens Auto-Injected): Add contract test &amp; alert PR</text>
+  <text x="640" y="464" fill="#a1a1aa" font-size="11">Generate schema regression test + copy cross-repo brief for pulse-service team.</text>
+
+  <text x="624" y="514" fill="#a1a1aa" font-size="11" font-weight="700">COMMANDS THIS PLAN ALLOWS</text>
+  <rect x="624" y="526" width="532" height="74" rx="6" fill="#111114" stroke="#3f3f46"/>
+  <text x="640" y="550" fill="#86efac" font-size="11" font-family="monospace">npm run typecheck</text>
+  <text x="640" y="570" fill="#86efac" font-size="11" font-family="monospace">npx vitest run src/routes/checkout.test.ts src/auth/token.test.ts</text>
+  <text x="640" y="590" fill="#71717a" font-size="10">Out-of-plan shell commands blocked by cursor-guard-hook.js</text>
+
+  <rect x="624" y="636" width="256" height="44" rx="7" fill="#2563eb"/>
+  <text x="668" y="663" fill="#ffffff" font-size="13" font-weight="700">Approve &amp; Run Plan</text>
+  <rect x="896" y="636" width="260" height="44" rx="7" fill="#27272a" stroke="#52525b"/>
+  <text x="938" y="663" fill="#e4e4e7" font-size="13" font-weight="600">Approve + Coffee Mode</text>
+
+  <rect y="736" width="1200" height="24" fill="#007acc"/>
+  <text x="16" y="752" fill="#ffffff" font-size="11">Plan-Guard Active · Hedging Check Passed · Ready for User Approval</text>
+</svg>

@@ -1,0 +1,17 @@
+flowchart TD
+    A[Developer Opens VS Code Workspace] --> B[Code0 Extension Activates & Loads sql.js Graph]
+    B --> C{How Does User Trigger ImpactLens?}
+    C -->|Editor Context Menu / CodeLens| D[Analyze Selected Symbol or File]
+    C -->|Git Tree Panel| E[Scan Staged Changes]
+    C -->|Chat Planned Mode| F[Agent Auto-Invokes MCP Tool]
+    D --> G[Query Local 1-2 Hop AST Callers]
+    E --> G
+    F --> G
+    G --> H[Query Code0 Backend for Cross-Repo Consumers]
+    H --> I[Compute Deterministic Risk Score 0-100]
+    I --> J[Render Focused Sub-Graph & Test Gap Warnings]
+    J --> K{Risk Score >= 60?}
+    K -->|Yes| L[Review Uncloned Consumers & Inject Into Plan]
+    K -->|No| M[Proceed Directly With Edit / Commit]
+    L --> N[Approve Plan & Execute via Claude / Codex / Copilot / Cursor]
+    N --> O[Verify Impacted Tests & Stage Changes in Git Tree]

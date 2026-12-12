@@ -1,0 +1,11 @@
+flowchart TD
+    Q[Developer Submits Prompt in Code0 Chat] --> R[Planner Extracts Target Files & Symbols]
+    R --> S[MCP Tool Call: code0_get_blast_radius]
+    S --> T[Deterministic Engine Returns Consumers & Risk Score]
+    T --> U{Ambiguous Cross-Repo Breaking Change?}
+    U -->|Yes| V[Plan-Guard Hedging Detector Flags Unresolved Decision]
+    V --> W[Prompt Developer to Confirm Compatibility Strategy]
+    W --> X[LLM Synthesizes Step-by-Step Tasks + Test Checklist]
+    U -->|No| X
+    X --> Y[Show Allowed Shell Commands & Affected Repos]
+    Y --> Z[Developer Approves Plan -> Agent Executes Turn]

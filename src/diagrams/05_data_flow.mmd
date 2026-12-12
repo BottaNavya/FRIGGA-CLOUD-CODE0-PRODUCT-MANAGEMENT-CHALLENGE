@@ -1,0 +1,11 @@
+flowchart LR
+    A[Raw Source Files on Disk] -->|WASM Tree-sitter AST Walk| B[Local Symbols & Call Edges]
+    B --> C[(Local sql.js Index)]
+    D[Git Commit History & Staged Diff] --> E[Modified Symbols & Churn Score]
+    C --> F[Local Impact Traversal]
+    E --> F
+    C -->|Structural Metadata Only - No Source Files| G[Frigga Org Code Map]
+    G --> H[Cross-Repo Consumer Match]
+    F --> I[Risk Score & Impact Aggregator]
+    H --> I
+    I --> J[ImpactLens Sub-Graph, Insights & Plan Context]

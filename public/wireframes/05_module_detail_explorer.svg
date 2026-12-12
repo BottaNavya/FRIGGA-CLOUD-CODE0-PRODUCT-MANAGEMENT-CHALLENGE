@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="1200" height="760" fill="#18181b" rx="10"/>
+  <rect width="1200" height="36" fill="#111114" rx="10"/>
+  <text x="415" y="22" fill="#a1a1aa" font-size="11">Screen 5 — Detailed Module Exploration Screen (Symbol &amp; Churn Inspector)</text>
+
+  <!-- Breadcrumb Bar -->
+  <rect x="24" y="52" width="1152" height="44" rx="8" fill="#252526" stroke="#3f3f46"/>
+  <text x="42" y="79" fill="#60a5fa" font-size="12" font-weight="600">orbit-backend</text>
+  <text x="136" y="79" fill="#71717a" font-size="12">&gt;</text>
+  <text x="152" y="79" fill="#e4e4e7" font-size="12">src</text>
+  <text x="178" y="79" fill="#71717a" font-size="12">&gt;</text>
+  <text x="194" y="79" fill="#e4e4e7" font-size="12">auth</text>
+  <text x="230" y="79" fill="#71717a" font-size="12">&gt;</text>
+  <text x="246" y="79" fill="#ffffff" font-size="12" font-weight="700">token.ts</text>
+  <rect x="330" y="63" width="110" height="22" rx="11" fill="#1e3a8a"/>
+  <text x="346" y="78" fill="#93c5fd" font-size="10" font-weight="600">Domain Service</text>
+  <rect x="1008" y="60" width="150" height="28" rx="6" fill="#2563eb"/>
+  <text x="1028" y="78" fill="#ffffff" font-size="11" font-weight="600">Open in VS Code</text>
+
+  <!-- Exported Symbols Panel -->
+  <rect x="24" y="114" width="700" height="306" rx="8" fill="#252526" stroke="#3f3f46"/>
+  <text x="44" y="142" fill="#ffffff" font-size="13" font-weight="700">Exported Symbols &amp; Blast-Radius Metrics</text>
+  <rect x="44" y="158" width="660" height="28" fill="#1e1e1e"/>
+  <text x="58" y="176" fill="#a1a1aa" font-size="10" font-weight="700">SYMBOL</text>
+  <text x="258" y="176" fill="#a1a1aa" font-size="10" font-weight="700">LOCAL CALLERS</text>
+  <text x="388" y="176" fill="#a1a1aa" font-size="10" font-weight="700">CROSS-REPO</text>
+  <text x="508" y="176" fill="#a1a1aa" font-size="10" font-weight="700">RISK SCORE</text>
+  <text x="618" y="176" fill="#a1a1aa" font-size="10" font-weight="700">TESTS</text>
+
+  <!-- Symbol 1 (Selected) -->
+  <rect x="44" y="190" width="660" height="58" rx="5" fill="#1e3a8a" fill-opacity="0.35" stroke="#3b82f6"/>
+  <text x="58" y="216" fill="#ffffff" font-size="12" font-weight="700">verifySession()</text>
+  <text x="58" y="234" fill="#93c5fd" font-size="10">Line 42 · async function</text>
+  <text x="258" y="224" fill="#e4e4e7" font-size="12">4 callers</text>
+  <text x="388" y="224" fill="#fbbf24" font-size="12" font-weight="600">3 repos</text>
+  <rect x="508" y="208" width="68" height="22" rx="11" fill="#7f1d1d"/>
+  <text x="520" y="223" fill="#fca5a5" font-size="10" font-weight="700">78 High</text>
+  <text x="618" y="224" fill="#f59e0b" font-size="11">3/4 covered</text>
+
+  <!-- Symbol 2 -->
+  <line x1="44" y1="306" x2="704" y2="306" stroke="#27272a"/>
+  <text x="58" y="274" fill="#e4e4e7" font-size="12" font-weight="600">issueRefreshToken()</text>
+  <text x="58" y="292" fill="#a1a1aa" font-size="10">Line 96 · async function</text>
+  <text x="258" y="282" fill="#e4e4e7" font-size="12">2 callers</text>
+  <text x="388" y="282" fill="#a1a1aa" font-size="12">0 repos</text>
+  <rect x="508" y="266" width="68" height="22" rx="11" fill="#78350f"/>
+  <text x="522" y="281" fill="#fde68a" font-size="10" font-weight="700">34 Med</text>
+  <text x="618" y="282" fill="#4ade80" font-size="11">2/2 covered</text>
+
+  <!-- Symbol 3 -->
+  <text x="58" y="334" fill="#e4e4e7" font-size="12" font-weight="600">hashTokenSecret()</text>
+  <text x="58" y="352" fill="#a1a1aa" font-size="10">Line 134 · helper</text>
+  <text x="258" y="342" fill="#e4e4e7" font-size="12">1 caller</text>
+  <text x="388" y="342" fill="#a1a1aa" font-size="12">0 repos</text>
+  <rect x="508" y="326" width="68" height="22" rx="11" fill="#14532d"/>
+  <text x="522" y="341" fill="#86efac" font-size="10" font-weight="700">12 Low</text>
+  <text x="618" y="342" fill="#4ade80" font-size="11">1/1 covered</text>
+
+  <!-- Right Panel: Git Churn & Owners -->
+  <rect x="744" y="114" width="432" height="306" rx="8" fill="#252526" stroke="#3f3f46"/>
+  <text x="764" y="142" fill="#ffffff" font-size="13" font-weight="700">90-Day Git Churn &amp; Blame Owners</text>
+  <text x="764" y="166" fill="#fbbf24" font-size="11">14 commits in 90 days (Top 8% hotspot in repo)</text>
+  <!-- Mini Bar Chart -->
+  <rect x="764" y="250" width="36" height="40" rx="3" fill="#3b82f6"/>
+  <rect x="812" y="220" width="36" height="70" rx="3" fill="#3b82f6"/>
+  <rect x="860" y="260" width="36" height="30" rx="3" fill="#3b82f6"/>
+  <rect x="908" y="190" width="36" height="100" rx="3" fill="#ef4444"/>
+  <rect x="956" y="230" width="36" height="60" rx="3" fill="#f59e0b"/>
+  <rect x="1004" y="245" width="36" height="45" rx="3" fill="#3b82f6"/>
+  <text x="764" y="316" fill="#a1a1aa" font-size="10">Primary Authors (from Git Tree):</text>
+  <text x="764" y="340" fill="#e4e4e7" font-size="11">• Priya Nair (9 commits · last 4d ago)</text>
+  <text x="764" y="362" fill="#e4e4e7" font-size="11">• Aarav Menon (3 commits · last 19d ago)</text>
+  <text x="764" y="394" fill="#60a5fa" font-size="11">View Commits in Git Tree →</text>
+
+  <!-- Bottom Panel: Verification Test Matrix -->
+  <rect x="24" y="438" width="1152" height="282" rx="8" fill="#252526" stroke="#3f3f46"/>
+  <text x="44" y="466" fill="#ffffff" font-size="13" font-weight="700">Linked Verification &amp; Test Coverage Matrix</text>
+  <rect x="44" y="486" width="356" height="196" rx="6" fill="#18181b" stroke="#22c55e" stroke-opacity="0.6"/>
+  <text x="62" y="514" fill="#4ade80" font-size="12" font-weight="700">✓ COVERED LOCAL SUITES (2)</text>
+  <text x="62" y="544" fill="#e4e4e7" font-size="11">• src/auth/token.test.ts (14 unit specs)</text>
+  <text x="62" y="568" fill="#e4e4e7" font-size="11">• src/routes/checkout.test.ts (6 specs)</text>
+  <text x="62" y="646" fill="#60a5fa" font-size="11">Run Matched Local Tests ▶</text>
+
+  <rect x="422" y="486" width="356" height="196" rx="6" fill="#18181b" stroke="#22c55e" stroke-opacity="0.6"/>
+  <text x="440" y="514" fill="#4ade80" font-size="12" font-weight="700">✓ COVERED CROSS-REPO SUITES (2)</text>
+  <text x="440" y="544" fill="#e4e4e7" font-size="11">• orbit-frontend/session.spec.ts</text>
+  <text x="440" y="568" fill="#e4e4e7" font-size="11">• Harbor-Accounts-Hub/sso.test.ts</text>
+  <text x="440" y="646" fill="#a1a1aa" font-size="10">Contract shape verified via org index</text>
+
+  <rect x="800" y="486" width="356" height="196" rx="6" fill="#18181b" stroke="#f59e0b"/>
+  <text x="818" y="514" fill="#fbbf24" font-size="12" font-weight="700">⚠ UNCOVERED CONSUMER GAPS (1)</text>
+  <text x="818" y="544" fill="#fca5a5" font-size="11">• pulse-service/src/middleware/auth.ts</text>
+  <text x="818" y="568" fill="#a1a1aa" font-size="11">Calls /api/v1/session/verify with zero</text>
+  <text x="818" y="586" fill="#a1a1aa" font-size="11">detected test references.</text>
+  <rect x="818" y="624" width="220" height="32" rx="6" fill="#2563eb"/>
+  <text x="838" y="644" fill="#ffffff" font-size="11" font-weight="600">Add Contract Test to Plan →</text>
+
+  <rect y="736" width="1200" height="24" fill="#007acc"/>
+  <text x="16" y="752" fill="#ffffff" font-size="11">Module Explorer · orbit-backend/src/auth/token.ts · 3 Exported Symbols Indexed</text>
+</svg>

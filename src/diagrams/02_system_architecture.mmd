@@ -1,0 +1,24 @@
+flowchart LR
+    subgraph VSC["VS Code Extension Host (frigga.code0 v2.4+)"]
+        EXT["extension.js (Commands, CodeLens & Auth)"]
+        IDX["indexer.js (Tree-sitter WASM + sql.js)"]
+        MCP["agent-tools-mcp.js (code0_get_blast_radius)"]
+        UI["React Webview (ImpactLens Canvas & Insights)"]
+    end
+    subgraph Local["Developer Machine (Local-First)"]
+        FS[(Local Source Repo)]
+        GIT["Git Plumbing (Staged Diff & 90d Churn)"]
+        AGENTS["Local Coding CLIs (Claude / Codex / Copilot / Cursor)"]
+    end
+    subgraph Backend["Frigga Cloud Backend (code0.backendUrl)"]
+        API["Cross-Repo Impact API (POST /impact/resolve)"]
+        ORG[(Org Structural Graph)]
+    end
+    FS -->|Parsed Locally| IDX
+    EXT <--> IDX
+    EXT <--> GIT
+    EXT <--> UI
+    MCP <--> IDX
+    AGENTS <--> MCP
+    EXT -->|Symbol & Route Signatures Only| API
+    API <--> ORG

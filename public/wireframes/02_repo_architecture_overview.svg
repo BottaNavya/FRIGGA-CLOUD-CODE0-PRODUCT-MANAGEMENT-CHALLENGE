@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <rect width="1200" height="760" fill="#18181b" rx="10"/>
+  <rect width="1200" height="36" fill="#111114" rx="10"/>
+  <text x="415" y="22" fill="#a1a1aa" font-size="11">Screen 2 — Hierarchical Repository Architecture Overview (Layered View)</text>
+
+  <!-- Activity Bar + Narrow Sidebar -->
+  <rect x="0" y="36" width="52" height="700" fill="#18181b" stroke="#27272a"/>
+  <rect x="8" y="204" width="36" height="36" rx="6" fill="#1e3a8a"/>
+  <text x="18" y="227" fill="#60a5fa" font-size="14" font-weight="700">C0</text>
+  <rect x="52" y="36" width="220" height="700" fill="#202024" stroke="#27272a"/>
+  <text x="68" y="64" fill="#e4e4e7" font-size="12" font-weight="700">ARCHITECTURE LAYERS</text>
+  <rect x="68" y="80" width="188" height="30" rx="5" fill="#1e3a8a" fill-opacity="0.5" stroke="#3b82f6"/>
+  <text x="80" y="99" fill="#ffffff" font-size="11">✓ Entry / API (8 modules)</text>
+  <rect x="68" y="118" width="188" height="30" rx="5" fill="#27272a"/>
+  <text x="80" y="137" fill="#e4e4e7" font-size="11">✓ Domain / Services (14)</text>
+  <rect x="68" y="156" width="188" height="30" rx="5" fill="#27272a"/>
+  <text x="80" y="175" fill="#e4e4e7" font-size="11">✓ Data / Storage (6)</text>
+  <rect x="68" y="194" width="188" height="30" rx="5" fill="#27272a"/>
+  <text x="80" y="213" fill="#71717a" font-size="11">○ Tests Excluded (34 files)</text>
+
+  <text x="68" y="264" fill="#a1a1aa" font-size="11" font-weight="600">ENTRY POINT CLASSIFIER</text>
+  <text x="68" y="288" fill="#60a5fa" font-size="11">● HTTP Routes (REST/RPC)</text>
+  <text x="68" y="310" fill="#4ade80" font-size="11">● VS Code activate() / Commands</text>
+  <text x="68" y="332" fill="#c084fc" font-size="11">● Queue / Cron Workers</text>
+  <text x="68" y="360" fill="#71717a" font-size="10">Fixes non-web repo 500 error</text>
+
+  <!-- Main Canvas -->
+  <rect x="272" y="36" width="928" height="700" fill="#1e1e1e"/>
+  <!-- Top Filter Toolbar -->
+  <rect x="292" y="52" width="888" height="44" rx="6" fill="#252526" stroke="#3f3f46"/>
+  <rect x="304" y="61" width="136" height="26" rx="5" fill="#2563eb"/>
+  <text x="319" y="78" fill="#ffffff" font-size="11" font-weight="600">Layered Architecture</text>
+  <rect x="446" y="61" width="102" height="26" rx="5" fill="#27272a"/>
+  <text x="463" y="78" fill="#a1a1aa" font-size="11">Force Cluster</text>
+  <rect x="554" y="61" width="88" height="26" rx="5" fill="#27272a"/>
+  <text x="569" y="78" fill="#a1a1aa" font-size="11">Ego Focus</text>
+  <rect x="668" y="61" width="146" height="26" rx="5" fill="#14532d" stroke="#22c55e"/>
+  <text x="682" y="78" fill="#86efac" font-size="11">Exclude Tests: ON</text>
+  <rect x="826" y="61" width="180" height="26" rx="5" fill="#18181b" stroke="#3f3f46"/>
+  <text x="840" y="78" fill="#e4e4e7" font-size="11">Repo: orbit-backend ▾</text>
+
+  <!-- Tier 1: Entry / API -->
+  <rect x="292" y="114" width="888" height="170" rx="8" fill="#252526" stroke="#3b82f6" stroke-opacity="0.4"/>
+  <text x="312" y="138" fill="#60a5fa" font-size="12" font-weight="700">TIER 1 — ENTRY POINTS &amp; API CONTROLLERS (HTTP / COMMANDS / EVENTS)</text>
+  <rect x="312" y="154" width="250" height="108" rx="6" fill="#18181b" stroke="#3b82f6"/>
+  <text x="328" y="178" fill="#ffffff" font-size="12" font-weight="600">routes/checkout.ts</text>
+  <text x="328" y="198" fill="#93c5fd" font-size="10">POST /api/v1/checkout</text>
+  <text x="328" y="218" fill="#a1a1aa" font-size="10">12 connections · Risk 62</text>
+  <text x="328" y="244" fill="#60a5fa" font-size="10">Isolate Ego Graph →</text>
+
+  <rect x="592" y="154" width="250" height="108" rx="6" fill="#18181b" stroke="#3f3f46"/>
+  <text x="608" y="178" fill="#ffffff" font-size="12" font-weight="600">routes/session.ts</text>
+  <text x="608" y="198" fill="#93c5fd" font-size="10">GET /api/v1/session/verify</text>
+  <text x="608" y="218" fill="#a1a1aa" font-size="10">19 connections · Risk 78</text>
+  <text x="608" y="244" fill="#60a5fa" font-size="10">Isolate Ego Graph →</text>
+
+  <rect x="872" y="154" width="286" height="108" rx="6" fill="#18181b" stroke="#3f3f46"/>
+  <text x="888" y="178" fill="#ffffff" font-size="12" font-weight="600">workers/billingSync.ts</text>
+  <text x="888" y="198" fill="#c084fc" font-size="10">Queue Consumer: invoice.paid</text>
+  <text x="888" y="218" fill="#a1a1aa" font-size="10">6 connections · Risk 38</text>
+  <text x="888" y="244" fill="#60a5fa" font-size="10">Isolate Ego Graph →</text>
+
+  <!-- Arrows Tier 1 -> Tier 2 -->
+  <line x1="437" y1="262" x2="437" y2="320" stroke="#60a5fa" stroke-width="2"/>
+  <line x1="717" y1="262" x2="717" y2="320" stroke="#60a5fa" stroke-width="2"/>
+  <line x1="1015" y1="262" x2="750" y2="320" stroke="#c084fc" stroke-width="2" stroke-dasharray="5,4"/>
+
+  <!-- Tier 2: Domain / Service -->
+  <rect x="292" y="320" width="888" height="178" rx="8" fill="#252526" stroke="#f59e0b" stroke-opacity="0.4"/>
+  <text x="312" y="344" fill="#fbbf24" font-size="12" font-weight="700">TIER 2 — DOMAIN &amp; BUSINESS SERVICES (CROSS-REPO BOUNDARIES HIGHLIGHTED)</text>
+  <rect x="312" y="362" width="380" height="114" rx="6" fill="#1e293b" stroke="#ef4444"/>
+  <text x="328" y="386" fill="#ffffff" font-size="12" font-weight="700">auth/token.ts :: verifySession()</text>
+  <text x="328" y="406" fill="#fca5a5" font-size="10">HIGH-RISK HUB · 3 Cross-Repo Consumers · Churn: 14 commits/90d</text>
+  <text x="328" y="428" fill="#fbbf24" font-size="10">Called by: pulse-service, orbit-frontend, Harbor-Accounts-Hub</text>
+  <rect x="328" y="440" width="132" height="24" rx="4" fill="#2563eb"/>
+  <text x="342" y="456" fill="#ffffff" font-size="10" font-weight="600">Analyze Blast Radius</text>
+
+  <rect x="720" y="362" width="438" height="114" rx="6" fill="#18181b" stroke="#3f3f46"/>
+  <text x="736" y="386" fill="#ffffff" font-size="12" font-weight="600">services/orderEngine.ts</text>
+  <text x="736" y="406" fill="#a1a1aa" font-size="10">Internal Domain Service · 0 external repo dependencies</text>
+  <text x="736" y="428" fill="#4ade80" font-size="10">✓ 94% test proximity coverage</text>
+
+  <!-- Arrows Tier 2 -> Tier 3 -->
+  <line x1="500" y1="476" x2="500" y2="534" stroke="#f59e0b" stroke-width="2"/>
+  <line x1="920" y1="476" x2="920" y2="534" stroke="#60a5fa" stroke-width="2"/>
+
+  <!-- Tier 3: Data / Storage -->
+  <rect x="292" y="534" width="888" height="168" rx="8" fill="#252526" stroke="#22c55e" stroke-opacity="0.4"/>
+  <text x="312" y="558" fill="#4ade80" font-size="12" font-weight="700">TIER 3 — DATA STORES, REPOSITORIES &amp; EXTERNAL PACKAGES</text>
+  <rect x="312" y="576" width="268" height="104" rx="6" fill="#18181b" stroke="#22c55e"/>
+  <text x="328" y="600" fill="#ffffff" font-size="12" font-weight="600">db/sessionStore.ts</text>
+  <text x="328" y="622" fill="#86efac" font-size="10">PostgreSQL + Redis Cache</text>
+  <text x="328" y="644" fill="#a1a1aa" font-size="10">Zero circular dependencies</text>
+
+  <rect x="602" y="576" width="268" height="104" rx="6" fill="#18181b" stroke="#3f3f46"/>
+  <text x="618" y="600" fill="#ffffff" font-size="12" font-weight="600">db/ledgerRepo.ts</text>
+  <text x="618" y="622" fill="#a1a1aa" font-size="10">SQL Migrations &amp; Queries</text>
+
+  <rect x="892" y="576" width="266" height="104" rx="6" fill="#18181b" stroke="#3f3f46"/>
+  <text x="908" y="600" fill="#ffffff" font-size="12" font-weight="600">External SDKs (Toggleable)</text>
+  <text x="908" y="622" fill="#a1a1aa" font-size="10">zod, jsonwebtoken, pg</text>
+
+  <rect y="736" width="1200" height="24" fill="#007acc"/>
+  <text x="16" y="752" fill="#ffffff" font-size="11">Layered View · 28 Production Modules Shown (34 Test Files Hidden) · 0 Overlapping Labels</text>
+</svg>
