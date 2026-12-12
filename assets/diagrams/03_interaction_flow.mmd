@@ -1,0 +1,23 @@
+sequenceDiagram
+    actor Dev as Developer
+    participant Editor as VS Code Editor / Git Tree
+    participant Ext as Extension Host
+    participant Local as Local sql.js Engine
+    participant Cloud as Code0 Backend API
+    participant Plan as Code0 Plan & Agent
+
+    Dev->>Editor: Trigger "Analyze Blast Radius" on verifySession()
+    Editor->>Ext: Dispatch code0.analyzeBlastRadius(symbolId)
+    Ext->>Editor: Open ImpactLens Panel (Skeleton State)
+    par Local Graph & Git Churn
+        Ext->>Local: BFS 2-Hop Reverse Edges + 90d Churn + Test Links
+        Local-->>Ext: 4 Local Callers, 1 Uncovered Module (120ms)
+    and Cross-Repo Consumer Query
+        Ext->>Cloud: POST /api/v1/code0/impact/resolve
+        Cloud-->>Ext: 3 Cross-Repo Consumers + Evidence (840ms)
+    end
+    Ext->>Ext: Compute Risk Score (78/100 High)
+    Ext-->>Editor: Render Ego Sub-Graph, Risk Breakdown & Uncloned Snippets
+    Dev->>Editor: Click "Create Contract-Safe Plan"
+    Editor->>Plan: Seed Plan with Impacted Files & Required Tests
+    Plan-->>Dev: Present Plan (Hedging Check Passed) for Approval
